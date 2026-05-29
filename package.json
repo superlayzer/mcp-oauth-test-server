@@ -1,0 +1,40 @@
+{
+  "name": "mcp-oauth-test-server",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 3008 --inspector-port 9230",
+    "start": "wrangler dev --port 3008 --inspector-port 9230",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "hono": "4.12.18"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20260131.0",
+    "typescript": "5.9.3",
+    "wrangler": "4.80.0"
+  },
+  "version": "0.1.0",
+  "description": "Minimal OAuth 2.1 authorization server + OAuth-protected MCP server for testing MCP clients: discovery, dynamic client registration, PKCE, token exchange, and refresh",
+  "author": "Superlayzer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/superlayzer/mcp-oauth-test-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "oauth",
+    "oauth2",
+    "pkce",
+    "dynamic-client-registration",
+    "cloudflare-workers"
+  ],
+  "packageManager": "pnpm@10.19.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
